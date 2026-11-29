@@ -1,0 +1,32 @@
+Trajectoire by PhildLC
+Copyright (c) 2026 PhildLC. Tous droits réservés sauf mention contraire.
+
+Version personnelle, à usage non commercial. Modification interdite.
+
+Le code et les contenus propres à Trajectoire (fichiers index.html, sw.js,
+manifest.webmanifest et icônes) sont mis à disposition selon les termes de la
+licence Creative Commons Attribution - Pas d'Utilisation Commerciale -
+Pas de Modification 4.0 International (CC BY-NC-ND 4.0) :
+https://creativecommons.org/licenses/by-nc-nd/4.0/deed.fr
+
+En résumé, vous pouvez utiliser l'application et partager son lien ou une copie
+non modifiée, en citant « Trajectoire by PhildLC ». Sont interdits sans accord
+écrit de l'auteur :
+- toute utilisation commerciale (vente, publicité, service payant) ;
+- toute modification, adaptation ou diffusion d'une version modifiée.
+
+Composants et données de tiers, qui restent soumis à leur propre licence :
+- Leaflet 1.9.4, (c) Volodymyr Agafonkin et contributeurs, licence BSD-2-Clause ;
+- Open EV Data, (c) KilowattApp, licence MIT ;
+- Fonds de carte et lieux : (c) les contributeurs OpenStreetMap, licence ODbL ;
+- Adresses : IGN Géoplateforme et Base Adresse Nationale (Licence Ouverte Etalab) ;
+- Itinéraires : OSRM (serveur de démonstration) ;
+- Prix des carburants : data.economie.gouv.fr (Licence Ouverte Etalab) ;
+- Bornes IRVE statiques et dynamiques : data.gouv.fr et ODRÉ (Licence Ouverte Etalab) ;
+- Incidents : Bison Futé, via data.gouv.fr (Licence Ouverte Etalab) ;
+- Véhicules thermiques : ADEME (Licence Ouverte Etalab) ;
+- Trafic, incidents et recharge TomTom : service utilisé avec la clé personnelle
+  de chaque utilisateur, selon les conditions de TomTom.
+
+L'application est fournie « en l'état », sans garantie d'aucune sorte.
+Vérifiez toujours la signalisation, les prix et la disponibilité sur place.
