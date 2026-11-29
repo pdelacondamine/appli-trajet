@@ -20,6 +20,7 @@ Composants et données de tiers, qui restent soumis à leur propre licence :
 - Open EV Data, (c) KilowattApp, licence MIT ;
 - Fonds de carte et lieux : (c) les contributeurs OpenStreetMap, licence ODbL ;
 - Adresses : IGN Géoplateforme et Base Adresse Nationale (Licence Ouverte Etalab) ;
+- Recherche de lieux : Photon (Komoot), données (c) les contributeurs OpenStreetMap (ODbL) ;
 - Itinéraires : OSRM (serveur de démonstration) ;
 - Prix des carburants : data.economie.gouv.fr (Licence Ouverte Etalab) ;
 - Bornes IRVE statiques et dynamiques : data.gouv.fr et ODRÉ (Licence Ouverte Etalab) ;
